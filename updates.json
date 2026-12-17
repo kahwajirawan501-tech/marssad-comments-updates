@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "marssad-comments@kahwajirawan501-tech": {
+      "updates": [
+        {
+          "version": "12.0.0",
+          "update_link": "https://github.com/kahwajirawan501-tech/marssad-comments-updates/releases/download/v12.0.0/marssad-comments-12.0.0.xpi"
+        }
+      ]
+    }
+  }
+}
